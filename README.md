@@ -75,7 +75,7 @@ End-to-end проект по анализу юнит-экономики, асс�
 ---
 
 ## Структура репозитория
-* `src/etl_ozon_analysis.py` — скрипт обработки данных и расчетов.
+* `src/de_janeiro_analysis.py` — скрипт обработки данных и расчетов.
 * `dashboard/de_janeiro_presentation.pdf` — презентация дашборда (4 страницы).
 * `dashboard/de_janeiro_dashboard.pbix` — исходный файл Power BI.
 * `images/` — скриншоты страниц дашборда.
